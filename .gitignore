@@ -6,3 +6,6 @@ h-is-for-hawk.*
 
 # Keep only the index.html file
 !index.html
+
+# Allow project documentation and specs
+!DOC_SYNC_SPEC.md
